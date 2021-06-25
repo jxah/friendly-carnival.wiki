@@ -1,0 +1,12 @@
+The space should have continents or regions corresponding to each subject.
+
+
+
+| subject | element | name of the continent | description | 
+|------------------------+---+---+-----|
+| math | air/storm | TBD (with Isaac)  | somewhere in the clouds | 
+| reading | water | TBD | somewhere underwater, fish are books | 
+| coding | astral | TBD | in the sky, stars look like `* <> #` |
+| writing | earth | TBD | garden-like, writing plants seeds, reading (water) makes them grow |
+| science | fire | TBD | hot place? idk | 
+| music | ice | TBD | snowy place, ice instruments | 
